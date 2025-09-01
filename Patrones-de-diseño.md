@@ -1,0 +1,5 @@
+# Strategy
+
+**Ejemplo**
+
+Es esto
